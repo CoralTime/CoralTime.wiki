@@ -4,7 +4,7 @@ Choose ASP.NET and wev development Workload
 ##  Step 2: Install [NodeJS](https://nodejs.org/en/)
 Use LTS Version 
 
-##  Step 3: Download [Repository](https://coralteq.visualstudio.com/DefaultCollection/_git/CoralTime)
-TODO: Change to git repository
+##  Step 3: Clone [Repository](https://github.com/CoralTime/CoralTime.git) 
+git clone https://github.com/CoralTime/CoralTime.git
 
 ##  Step 4: Additional Setup:
