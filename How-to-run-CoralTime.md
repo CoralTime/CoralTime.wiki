@@ -7,4 +7,4 @@ Use LTS Version
 ##  Step 3: Download [Repository](https://coralteq.visualstudio.com/DefaultCollection/_git/CoralTime)
 TODO: Change to git repository
 
-##  Step 4:Additional Setup:
+##  Step 4: Additional Setup:
