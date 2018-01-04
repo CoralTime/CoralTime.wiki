@@ -11,27 +11,27 @@ Use LTS Version
 git clone https://github.com/CoralTime/CoralTime.git
 
 ##  Step 4: Additional Setup:
-1. Open `Visual Studio: Tools -> Options -> Projects and Solutions -> Web Package Management -> External Web Tools`
-1.1. Put path where you install NodeJS (example: C:\Program Files\nodejs) 
+1. **Open `Visual Studio: Tools -> Options -> Projects and Solutions -> Web Package Management -> External Web Tools`**
+1.1. Put path where you install NodeJS (`example: C:\Program Files\nodejs`) 
 1.2. Set this path to the first place in this list: 
         A. Create New Path.
-	B. Fill path where you install NodeJS (example: C:\Program Files\nodejs)
+	B. Fill path where you install NodeJS (`example: C:\Program Files\nodejs`)
 	C. Put up your row with NodeJS path at the first position by means of an arrow up
 
 ![VS Setup NodeJs](https://i.imgur.com/3QmOw40.png)
 
-2. Open Visual Studio: Tools -> Extensions and Updates. 
+2.** Open `Visual Studio: Tools -> Extensions and Updates. `**
    2.1. Install [NPM Task Runner](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.NPMTaskRunner)  
      
 ![Install NPM Task Runner](https://i.imgur.com/sJTNF1d.png)
 
-3. Open Project in VS by next path: \backend\CoralTime.sln
-3.1. Solution Explorer  -> package.json -> Task Runner Explorer.
+3. **Open Project in VS by next path: `\backend\CoralTime.sln`**
+3.1. `Solution Explorer  -> package.json -> Task Runner Explorer.`
 
 ![Task Runner Explorer](https://i.imgur.com/9xwSTJg.png)
 
-3.2. Run **1_NpmInstall ** - Install NPM into local fronend folder;
-3.3 Build Frontend: **2_BuildFrontEnd **
+3.2. Run **`1_NpmInstall `** - Install NPM into local fronend folder;
+3.3 Build Frontend: **`2_BuildFrontEnd `**
 * If all the scripts have successfully completed, you will see the next message «Process terminated with code 0.»
 
 ![npm install](https://i.imgur.com/8LmO8eW.png)
@@ -40,25 +40,25 @@ git clone https://github.com/CoralTime/CoralTime.git
 ![StartUp Project](https://i.imgur.com/q1kiQsR.png)
 
 ##  Step 5: Create DBs
-1. Create CoralTime DB.
+1. **Create CoralTime DB.**
 Uncomment string for create DB in Startup.cs and check DefaultConnection in appsettings.json. 
 Run Solution and wait for creation CoralTime Database and check it!
 
 ![CoralTime DB](https://i.imgur.com/ShaPgjr.png)
 
-2. Create CoralTimeTest DB.
+2.** Create CoralTimeTest DB.**
 Change DefaultConnection in appsettings.json and in the Solution.
 Restart Solution and wait for creation CoralTimeTest database and check it!
 
 ![CoralTimeTest DB](https://i.imgur.com/xsbpCYv.png)
 
-3. Working Setting
+3.** Working Setting**
 Stop Solution. 
 Comment string for create DB in Startup.cs and set DefaultConnection and TestConnection in appsettings.json. 
 
 ![working settings](https://i.imgur.com/gisOFip.png)
 
-4. Tests
+##  Step 6: Tests 
 Before Solution fully running, you should check the CoralTime.Tests. 
 Try to run Tests by TextExplorer and check results. Test results must be successfully.
 
@@ -75,17 +75,17 @@ That you have next values in your CoralTime.Tests Db in Members table:
 
 ![CoralTime.Tests ](https://i.imgur.com/eYK7EXj.png)
 
-5. Run Solution.
-5.1. Run Solution and try to login using Login/Password for your User from defaultDBData.json:
+##  Step 7: Run Solution.
+1. Run Solution and try to login using Login/Password for your User from defaultDBData.json:
 
 ![login](https://i.imgur.com/iRfjclj.png)
 
- If your login is successful, you can add your first TimeEntry!
+2. If your login is successful, you can add your first TimeEntry!
 
 ![calendar page](https://i.imgur.com/Wofffz7.png)
 
-After successful adding, you can see:
+3. After successful adding, you can see:
 
 ![adding timeEntry](https://i.imgur.com/bamZmQH.png)
 
-Profit!
+## Profit!
