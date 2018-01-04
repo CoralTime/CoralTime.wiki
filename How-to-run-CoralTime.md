@@ -11,12 +11,12 @@ Use LTS Version
 git clone https://github.com/CoralTime/CoralTime.git
 
 ##  Step 4: Additional Setup:
-1. **Open `Visual Studio: Tools -> Options -> Projects and Solutions -> Web Package Management -> External Web Tools`**
-1.1. Put path where you install NodeJS (`example: C:\Program Files\nodejs`) 
-1.2. Set this path to the first place in this list: 
-        A. Create New Path.
-	B. Fill path where you install NodeJS (`example: C:\Program Files\nodejs`)
-	C. Put up your row with NodeJS path at the first position by means of an arrow up
+1. **Open `Visual Studio: Tools -> Options -> Projects and Solutions -> Web Package Management -> External Web Tools`** <br />
+1.1. Put path where you install NodeJS (`example: C:\Program Files\nodejs`) <br />
+1.2. Set this path to the first place in this list: <br />
+        A. Create New Path.<br />
+	B. Fill path where you install NodeJS (`example: C:\Program Files\nodejs`)<br />
+	C. Put up your row with NodeJS path at the first position by means of an arrow up<br />
 
 ![VS Setup NodeJs](https://i.imgur.com/3QmOw40.png)
 
