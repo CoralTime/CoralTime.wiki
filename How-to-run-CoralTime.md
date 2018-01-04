@@ -20,7 +20,7 @@ git clone https://github.com/CoralTime/CoralTime.git
 
 ![VS Setup NodeJs](https://i.imgur.com/3QmOw40.png)
 
-2.** Open `Visual Studio: Tools -> Extensions and Updates. `**
+2. **Open `Visual Studio: Tools -> Extensions and Updates. `**
    2.1. Install [NPM Task Runner](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.NPMTaskRunner)  
      
 ![Install NPM Task Runner](https://i.imgur.com/sJTNF1d.png)
@@ -30,7 +30,7 @@ git clone https://github.com/CoralTime/CoralTime.git
 
 ![Task Runner Explorer](https://i.imgur.com/9xwSTJg.png)
 
-3.2. Run **`1_NpmInstall `** - Install NPM into local fronend folder;
+3.2. Run ** `1_NpmInstall ` ** - Install NPM into local fronend folder;
 3.3 Build Frontend: **`2_BuildFrontEnd `**
 * If all the scripts have successfully completed, you will see the next message «Process terminated with code 0.»
 
