@@ -36,4 +36,56 @@ git clone https://github.com/CoralTime/CoralTime.git
 
 ![npm install](https://i.imgur.com/8LmO8eW.png)
 
+3.4. Set CoralTime as StartUp Project (instead default IIS Express)
+![StartUp Project](https://i.imgur.com/q1kiQsR.png)
 
+##  Step 5: Create DBs
+1. Create CoralTime DB.
+Uncomment string for create DB in Startup.cs and check DefaultConnection in appsettings.json. 
+Run Solution and wait for creation CoralTime Database and check it!
+
+![CoralTime DB](https://i.imgur.com/ShaPgjr.png)
+
+2. Create CoralTimeTest DB.
+Change DefaultConnection in appsettings.json and in the Solution.
+Restart Solution and wait for creation CoralTimeTest database and check it!
+
+![CoralTimeTest DB](https://i.imgur.com/xsbpCYv.png)
+
+3. Working Setting
+Stop Solution. 
+Comment string for create DB in Startup.cs and set DefaultConnection and TestConnection in appsettings.json. 
+
+![working settings](https://i.imgur.com/gisOFip.png)
+
+4. Tests
+Before Solution fully running, you should check the CoralTime.Tests. 
+Try to run Tests by TextExplorer and check results. Test results must be successfully.
+
+![TextExplorer ](https://i.imgur.com/CTHAfW0.png)
+
+**About Tests:**
+1.  «TestMethodNonAuth» try to check ping to your CoralTimeTests Db.
+2.  «TestMethodAuth» try to compare count of Members in the CoralTimeTests Db in table Members and your test custom value (2). 
+*If you create database by next settings from defaultDBData.json:
+
+![CoralTimeTests ](https://i.imgur.com/e7UGwor.png)
+
+That you have next values in your CoralTime.Tests Db in Members table:
+
+![CoralTime.Tests ](https://i.imgur.com/eYK7EXj.png)
+
+5. Run Solution.
+5.1. Run Solution and try to login using Login/Password for your User from defaultDBData.json:
+
+![login](https://i.imgur.com/iRfjclj.png)
+
+ If your login is successful, you can add your first TimeEntry!
+
+![calendar page](https://i.imgur.com/Wofffz7.png)
+
+After successful adding, you can see:
+
+![adding timeEntry](https://i.imgur.com/bamZmQH.png)
+
+Profit!
