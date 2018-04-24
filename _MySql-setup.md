@@ -1,0 +1,9 @@
+If you want to use MySQL database management system, you need to:
+1. set in appsettings: "UseMySql": true 
+2. write in appsettings: "DefaultConnectionMySQL":  ......
+
+If you want to create new migration for MySQL you need to: 
+1. set in appsettings: "UseMySql": true 
+2. write in appsettings: "DefaultConnectionMySQL":  ......
+3. choose CoralTime.MySqlMigrations project in Package Manager Console 
+4. run a command Add-Migration ......
